@@ -22,14 +22,14 @@
 
 .btn-primary {
   background-color: var(--color-accent);
-  color: #FCFAF6;
+  color: #FFFFFF;
   border-color: var(--color-accent);
 }
 
 .btn-primary:hover {
   background-color: var(--color-accent-hover);
   border-color: var(--color-accent-hover);
-  color: #FCFAF6;
+  color: #FFFFFF;
 }
 
 .btn-secondary {
@@ -414,17 +414,17 @@
     position: fixed;
     top: 0;
     left: 0;
-    width: 100vw; /* العرض كامل ديال الشاشة */
-    height: 100vh; /* الطول كامل ديال الشاشة */
-    background-color: var(--color-bg); /* خلفية صلبة 100% */
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--color-bg);
     padding: 6rem var(--container-px) var(--space-8);
-    display: none; /* مخبية بالكامل فالبداية */
-    z-index: 99999; /* فوق الصورة وفوق أي حاجة */
+    display: none;
+    z-index: 99999;
     overflow-y: auto;
   }
 
   .main-nav.is-open {
-    display: block; /* كتبان ملي كتحلها */
+    display: block;
   }
 
   .main-nav ul {
@@ -450,7 +450,7 @@
 
   .menu-toggle {
     display: inline-flex;
-    z-index: 100000; /* زر الإغلاق فوق كلشي */
+    z-index: 100000;
     position: relative;
   }
 }
