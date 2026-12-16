@@ -1,38 +1,38 @@
 /* ============================================
-   DESIGN TOKENS — Green & Mint
+   DESIGN TOKENS — Green & Gold
    ============================================ */
 
 :root {
   /* ---------- COLORS — LIGHT MODE ---------- */
-  --color-bg:               #FFFFFF;
-  --color-surface:          #F7FAF8;
+  --color-bg:               #F7F9F6;
+  --color-surface:          #EEF3EE;
   --color-surface-elevated: #FFFFFF;
-  --color-text-primary:     #231F20;
-  --color-text-secondary:   #385B4F;
-  --color-text-muted:       #6B8A7A;
+  --color-text-primary:     #1A2B22;
+  --color-text-secondary:   #3D5A4A;
+  --color-text-muted:       #7A9184;
 
-  /* Primary accent — Dark Green */
-  --color-accent:           #0A714E;
-  --color-accent-hover:     #003D20;
+  /* Primary accent — Deep Green */
+  --color-accent:           #1E5C42;
+  --color-accent-hover:     #164A34;
 
-  /* Secondary accent — Teal */
-  --color-accent-soft:      #009688;
-  --color-accent-soft-hover:#00B3A1;
+  /* Secondary accent — Gold */
+  --color-accent-soft:      #B8935A;
+  --color-accent-soft-hover:#C9A670;
 
-  /* Tertiary — Mint */
+  /* Tertiary — Soft Mint */
   --color-gold:             #A8CBB7;
-  --color-gold-soft:        #E6F2EC;
+  --color-gold-soft:        #E8F0EA;
 
   /* Borders */
-  --color-border:           #A8CBB7;
-  --color-border-strong:    #7FAF95;
-  --color-focus-ring:       #0A714E;
+  --color-border:           #C5D6CA;
+  --color-border-strong:    #9AB5A4;
+  --color-focus-ring:       #1E5C42;
 
   /* Status */
-  --color-success:          #0A714E;
-  --color-success-bg:       #E6F2EC;
-  --color-progress:         #009688;
-  --color-progress-bg:      #D9EDE6;
+  --color-success:          #1E5C42;
+  --color-success-bg:       #E3EEE7;
+  --color-progress:         #B8935A;
+  --color-progress-bg:      #F5EDDF;
 
   /* ---------- TYPOGRAPHY ---------- */
   --font-heading: 'Playfair Display', Georgia, 'Times New Roman', serif;
@@ -82,9 +82,9 @@
   --radius-full: 999px;
 
   /* ---------- SHADOWS ---------- */
-  --shadow-sm: 0 1px 2px rgba(35, 31, 32, 0.06);
-  --shadow-md: 0 4px 16px rgba(35, 31, 32, 0.08);
-  --shadow-lg: 0 12px 32px rgba(35, 31, 32, 0.10);
+  --shadow-sm: 0 1px 2px rgba(26, 43, 34, 0.06);
+  --shadow-md: 0 4px 16px rgba(26, 43, 34, 0.08);
+  --shadow-lg: 0 12px 32px rgba(26, 43, 34, 0.10);
 
   /* ---------- MOTION ---------- */
   --ease-out:    cubic-bezier(0.16, 1, 0.3, 1);
