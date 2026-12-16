@@ -97,6 +97,25 @@
   color: var(--color-text-primary);
 }
 
+/* ---------- FEATURE LIST (for project features) ---------- */
+.feature-list {
+  list-style: disc;
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.feature-list li {
+  font-size: var(--text-base);
+  color: var(--color-text-secondary);
+  line-height: var(--leading-normal);
+}
+
+.feature-list li::marker {
+  color: var(--color-accent-soft);
+}
+
 .badge {
   display: inline-block;
   padding: var(--space-1) var(--space-3);
@@ -116,6 +135,11 @@
 .badge-progress {
   color: var(--color-progress);
   background-color: var(--color-progress-bg);
+}
+
+.badge-team {
+  color: var(--color-accent);
+  background-color: var(--color-gold-soft);
 }
 
 .project-card {
@@ -221,6 +245,12 @@
 
 .project-section .tech-tags {
   margin-top: 0;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
 }
 
 .project-github {
