@@ -87,9 +87,10 @@ window.translations = {
     // Education
     'edu.label': '07 Education',
     'edu.title': 'Education',
-    'edu.ofppt.title': 'Technicien Spécialisé – Développement Digital',
+    'edu.ofppt.title': 'Technicien Spécialisé en Développement Digital – Option Web Full Stack',
+    'edu.ofppt.titleNote': '(Diploma as Fachtechnikerin in Digital Development – Focus Web Full Stack)',
     'edu.ofppt.place': 'ISTA Hay El Adarissa – OFPPT, Fès, Morocco',
-    'edu.ofppt.note': 'Specialization: Web Full Stack · Completed: September 2026',
+    'edu.ofppt.note': 'Completed: September 2026',
     'edu.bac.title': 'Baccalauréat – Sciences Physiques',
     'edu.bac.place': 'Fès, Morocco',
     'edu.germanCourses.title': 'German Language Studies',
@@ -109,8 +110,8 @@ window.translations = {
     'exp.b4': 'Participated in debugging, testing, and improving application functionality.',
 
     // Interests
-    'int.label': '09 Beyond Technology',
-    'int.title': 'Beyond Technology',
+    'int.label': '09 Hobbies & Interests',
+    'int.title': 'Hobbies & Interests',
     'int.body': 'Drawing, reading, and sports. I also enjoy exploring visual design, creative ideas, and emerging technologies.',
 
     // Contact
@@ -135,7 +136,7 @@ window.translations = {
     'nav.contact': 'Kontakt',
 
     // Hero
-    'hero.eyebrow': 'Absolventin im Bereich Full-Stack Development',
+    'hero.eyebrow': 'Absolventin einer Berufsausbildung im Bereich Digital Development',
     'hero.role': 'Angehende Softwareentwicklerin | Anwendungsentwicklung',
     'hero.tagline': 'Ausgebildet im Bereich Full-Stack Web Development mit praktischer Erfahrung in der Entwicklung von Webanwendungen und modernen Entwicklungstechnologien. Interessiert an Anwendungsarchitektur, Backend-Entwicklung und datenbankgestützten Lösungen.',
     'hero.seeking': 'Derzeit auf der Suche nach einer Ausbildung zur Fachinformatikerin für Anwendungsentwicklung (2027) in Deutschland.',
@@ -212,9 +213,10 @@ window.translations = {
     // Education
     'edu.label': '07 Ausbildung',
     'edu.title': 'Ausbildung',
-    'edu.ofppt.title': 'Technicien Spécialisé – Développement Digital',
+    'edu.ofppt.title': 'Technicien Spécialisé en Développement Digital – Option Web Full Stack',
+    'edu.ofppt.titleNote': '(Diplom als Fachtechnikerin im Bereich digitale Entwicklung – Schwerpunkt Web Full Stack)',
     'edu.ofppt.place': 'ISTA Hay El Adarissa – OFPPT, Fès, Marokko',
-    'edu.ofppt.note': 'Schwerpunkt: Web Full Stack · Abschluss: September 2026',
+    'edu.ofppt.note': 'Abschluss: September 2026',
     'edu.bac.title': 'Baccalauréat – Sciences Physiques',
     'edu.bac.place': 'Fès, Marokko',
     'edu.germanCourses.title': 'Deutschkurse',
@@ -234,8 +236,8 @@ window.translations = {
     'exp.b4': 'Unterstützung bei Debugging, Tests und der Verbesserung von Anwendungsfunktionen.',
 
     // Interests
-    'int.label': '09 Über die Technik hinaus',
-    'int.title': 'Über die Technik hinaus',
+    'int.label': '09 Hobbys & Interessen',
+    'int.title': 'Hobbys & Interessen',
     'int.body': 'Zeichnen, Lesen und Sport. Außerdem interessiere ich mich für visuelles Design, kreative Ideen und neue Technologien.',
 
     // Contact
@@ -246,6 +248,6 @@ window.translations = {
     'contact.cv': 'Deutschen Lebenslauf herunterladen',
 
     // Footer
-    'footer.role': 'Absolventin im Bereich Full-Stack Development'
+    'footer.role': 'Absolventin einer Berufsausbildung im Bereich Digital Development'
   }
 };
