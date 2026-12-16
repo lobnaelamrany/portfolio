@@ -1,143 +1,251 @@
 window.translations = {
-    en: {
-        // Meta
-        'meta.description': 'Portfolio of Lobna El Amrany, Full-Stack Development graduate from Morocco, interested in different areas of IT, digital technologies and business processes.',
+  en: {
+    // Navigation
+    'nav.about': 'About',
+    'nav.whyGermany': 'Why Germany',
+    'nav.skills': 'Skills',
+    'nav.projects': 'Projects',
+    'nav.education': 'Education',
+    'nav.experience': 'Experience',
+    'nav.contact': 'Contact',
 
-        // Navigation
-        'nav.home': 'Home',
-        'nav.about': 'About',
-        'nav.skills': 'Skills',
-        'nav.projects': 'Projects',
-        'nav.education': 'Education',
-        'nav.experience': 'Experience',
-        'nav.contact': 'Contact',
+    // Hero
+    'hero.eyebrow': 'Full-Stack Development Graduate',
+    'hero.role': 'Aspiring Software Developer | Application Development',
+    'hero.tagline': 'Vocationally trained in Full-Stack Web Development, with practical experience in building web applications and working with modern development technologies. Interested in application architecture, backend development, and database-driven solutions.',
+    'hero.seeking': 'Currently seeking an Ausbildung zur Fachinformatikerin für Anwendungsentwicklung (2027) in Germany.',
+    'hero.location': 'Fès, Morocco',
+    'hero.ctaWork': 'Explore Projects',
+    'hero.ctaContact': 'Contact Me',
+    'hero.ctaCV': 'Download CV',
 
-        // Hero
-        'hero.greeting': 'Hello, I am',
-        'hero.role': 'Aspiring IT Professional',
-        'hero.tagline': 'I have a background in Full-Stack Development and am open to exploring different areas of IT. I am eager to learn, gain practical experience, and grow professionally in Germany.',
-        'hero.cta': 'View My Work',
-        'hero.contact': 'Contact Me',
+    // About
+    'about.label': '01 About',
+    'about.title': 'About Me',
+    'about.p1': 'I am a Full-Stack Development graduate from Fès, Morocco, with a technical background in web application development and software engineering fundamentals.',
+    'about.p2': 'I completed my vocational training in Digital Development, specializing in Web Full-Stack Development, at ISTA Hay El Adarissa – OFPPT in September 2026.',
+    'about.p3': 'My technical background includes frontend and backend development, database design, programming, and application development. During my internship at MedinaClick, I contributed to a team-based hotel management application. I have also designed and developed independent projects, including Écloria and Fixora.',
+    'about.p4': 'I am particularly interested in developing reliable, well-structured software solutions and continuously expanding my technical expertise.',
 
-        // About
-        'about.title': 'About Me',
-        'about.subtitle': 'Get to know me',
-        'about.p1': 'My name is Lobna El Amrany, and I am from Fès, Morocco. I am a Full-Stack Development graduate with an interest in technology and digital solutions.',
-        'about.p2': 'During my training, I gained knowledge of web development, programming, databases, and the development of digital applications. I enjoy logical thinking, problem-solving, and learning new technologies.',
-        'about.p3': 'I am now looking for an opportunity to begin vocational training in the IT field in Germany. My background in Full-Stack Development has given me a solid starting point, and I am open to different IT specializations. I am motivated to learn new technologies, gain practical experience, and develop my skills in a professional environment.',
+    // Why Germany
+    'why.label': '02 Why Germany?',
+    'why.title': 'Why Germany?',
+    'why.p1': "Germany's dual vocational training system offers an ideal combination of structured technical education and practical professional experience.",
+    'why.p2': 'I value its hands-on approach, the opportunity to contribute to real development projects, and the chance to learn within an experienced technical team.',
+    'why.p3': 'Through vocational training in Germany, I aim to deepen my knowledge of software development, strengthen my professional skills, and establish a long-term career in application development.',
 
-        // Why Germany
-        'why.title': 'Why Germany?',
-        'why.subtitle': 'My motivation',
-        'why.p1': 'Germany offers excellent opportunities for vocational training and professional development, especially in the field of information technology.',
-        'why.p2': 'I want to work on real projects, learn from experienced professionals, and understand how IT systems, digital solutions, data, and business processes work in a professional environment. This is the kind of practical learning I am looking for.',
-        'why.p3': 'Germany has a strong reputation for technology, innovation, and quality. I want to grow in this environment, expand my technical knowledge, and develop both professionally and personally.',
+    // Career Objective
+    'goal.label': '03 Career Objective',
+    'goal.title': 'Career Objective',
+    'goal.headline': 'Ausbildung zur Fachinformatikerin für Anwendungsentwicklung – 2027',
+    'goal.body': 'My professional objective is to specialize in application development through a dual vocational training program in Germany. Building on my Full-Stack Development background, I aim to further develop my skills in software engineering, backend programming, database management, and the design of efficient applications.',
+    'goal.footer': 'I bring a solid technical foundation, practical project experience, a strong willingness to learn, and a structured approach to problem-solving.',
 
-        // Skills
-        'skills.title': 'Technical Skills',
-        'skills.subtitle': 'Technologies and tools I have worked with',
+    // Skills
+    'skills.label': '04 Skills',
+    'skills.title': 'Technical Skills',
+    'skills.frontend': 'Frontend Development',
+    'skills.backend': 'Backend Development',
+    'skills.databases': 'Database Management',
+    'skills.concepts': 'Software Concepts',
+    'skills.tools': 'Development Tools',
+    'skills.office': 'Office Applications',
 
-        // Projects
-        'projects.title': 'My Projects',
-        'projects.subtitle': 'Some of the work I have developed',
-        'projects.view': 'View Project',
-        'projects.code': 'Source Code',
+    // Languages
+    'lang.label': '05 Languages',
+    'lang.title': 'Languages',
+    'lang.ar': 'Arabic',
+    'lang.arLevel': 'Native',
+    'lang.de': 'German',
+    'lang.deLevel': 'B2 – telc Certificate, 2026',
+    'lang.fr': 'French',
+    'lang.frLevel': 'B2',
+    'lang.en': 'English',
+    'lang.enLevel': 'B1',
 
-        // Education
-        'education.title': 'Education',
-        'education.subtitle': 'My academic background',
+    // Projects
+    'projects.label': '06 Selected Projects',
+    'projects.title': 'Selected Projects',
+    'status.live': 'Completed · Live Application',
+    'status.completed': 'Completed',
+    'status.teamInternship': 'Team Project · Internship',
+    'project.focus': 'Key Focus',
+    'project.tech': 'Technologies',
 
-        // Experience
-        'experience.title': 'Experience',
-        'experience.subtitle': 'Practical experience',
+    'project.ecloria.subtitle': 'Cosmetics E-Commerce Platform',
+    'project.ecloria.overview': 'A full-stack e-commerce application developed for the cosmetics market, featuring product catalog management, customer orders, inventory control, supplier management, and an administrative dashboard.',
+    'project.ecloria.focus': 'Full-stack development, database management, inventory workflows, and e-commerce functionality.',
 
-        // Career Goal
-        'goal.title': 'My Career Goal',
-        'goal.headline': 'Vocational Training in IT',
-        'goal.body': 'My goal is to begin vocational training in the IT field in Germany. Through my Full-Stack Development training, I have gained initial knowledge of programming, databases, and digital solutions. I am open to different IT specializations, including software development, IT systems, data and process analysis, and digitalization management. I am eager to discover new areas and develop my skills through practical experience and professional training.',
-        'goal.footer': 'I have a clear goal: to build a career in IT. I am ready to learn, take on new challenges, and work hard to achieve it.',
+    'project.fixora.subtitle': 'Service Booking Platform',
+    'project.fixora.overview': 'A web-based service booking platform designed to connect service management with customer booking workflows. The application focuses on organizing services and managing booking operations through a structured interface.',
+    'project.fixora.focus': 'Backend development, application logic, database integration, and responsive user interfaces.',
 
-        // Contact
-        'contact.title': 'Contact Me',
-        'contact.subtitle': 'Let us get in touch',
-        'contact.name': 'Your Name',
-        'contact.email': 'Your Email',
-        'contact.message': 'Your Message',
-        'contact.send': 'Send Message',
+    'project.hotelapp.subtitle': 'Hotel Management System',
+    'project.hotelapp.overview': 'A hotel management web application developed as part of a final-year project during my internship at MedinaClick. Collaborated with a team on backend functionalities and database-related features.',
+    'project.hotelapp.focus': 'Team collaboration, backend implementation, database operations, and application testing.',
 
-        // Footer
-        'footer.rights': 'All rights reserved.',
-        'footer.made': 'Designed and developed by Lobna El Amrany'
-    },
+    // Education
+    'edu.label': '07 Education',
+    'edu.title': 'Education',
+    'edu.ofppt.title': 'Technicien Spécialisé – Développement Digital',
+    'edu.ofppt.place': 'ISTA Hay El Adarissa – OFPPT, Fès, Morocco',
+    'edu.ofppt.note': 'Specialization: Web Full Stack · Completed: September 2026',
+    'edu.bac.title': 'Baccalauréat – Sciences Physiques',
+    'edu.bac.place': 'Fès, Morocco',
+    'edu.germanCourses.title': 'German Language Studies',
+    'edu.germanCourses.place': 'Institut Yamama Zarqa, Fès, Morocco',
+    'edu.german.title': 'telc Deutsch B2 – Language Certificate',
+    'edu.german.place': 'Casablanca, Morocco',
 
-    de: {
-        // Meta
-        'meta.description': 'Portfolio von Lobna El Amrany, Absolventin der Full-Stack-Entwicklung aus Marokko mit Interesse an verschiedenen IT-Fachrichtungen, digitalen Technologien und Geschäftsprozessen.',
+    // Experience
+    'exp.label': '08 Professional Experience',
+    'exp.title': 'Professional Experience',
+    'exp.period': '01 April 2026 – 01 May 2026',
+    'exp.role': 'Web Development Internship',
+    'exp.place': 'MedinaClick, Fès, Morocco',
+    'exp.b1': 'Contributed to the development of HotelApp, a hotel management web application, as part of a development team.',
+    'exp.b2': 'Implemented backend functionalities using PHP and Laravel.',
+    'exp.b3': 'Worked with MySQL databases and application data.',
+    'exp.b4': 'Participated in debugging, testing, and improving application functionality.',
 
-        // Navigation
-        'nav.home': 'Startseite',
-        'nav.about': 'Über mich',
-        'nav.skills': 'Kenntnisse',
-        'nav.projects': 'Projekte',
-        'nav.education': 'Ausbildung',
-        'nav.experience': 'Erfahrung',
-        'nav.contact': 'Kontakt',
+    // Interests
+    'int.label': '09 Beyond Technology',
+    'int.title': 'Beyond Technology',
+    'int.body': 'Drawing, reading, and sports. I also enjoy exploring visual design, creative ideas, and emerging technologies.',
 
-        // Hero
-        'hero.greeting': 'Hallo, ich bin',
-        'hero.role': 'Angehende IT-Fachkraft',
-        'hero.tagline': 'Mit meiner Ausbildung im Bereich Full-Stack Development bringe ich erste IT-Kenntnisse mit. Ich bin offen für verschiedene IT-Fachrichtungen, lerne gerne Neues und möchte in Deutschland praktische Erfahrungen sammeln und mich beruflich weiterentwickeln.',
-        'hero.cta': 'Meine Projekte ansehen',
-        'hero.contact': 'Kontakt aufnehmen',
+    // Contact
+    'contact.label': '10 Contact',
+    'contact.title': "Let's Connect",
+    'contact.intro': 'I am interested in opportunities for vocational training in application development in Germany starting in 2027.',
+    'contact.location': 'Fès, Morocco',
+    'contact.cv': 'Download German CV',
 
-        // About
-        'about.title': 'Über mich',
-        'about.subtitle': 'Lernen Sie mich kennen',
-        'about.p1': 'Mein Name ist Lobna El Amrany und ich komme aus Fès in Marokko. Ich bin Absolventin im Bereich Full-Stack Development und interessiere mich für Technologie und digitale Lösungen.',
-        'about.p2': 'Während meiner Ausbildung habe ich Kenntnisse in Webentwicklung, Programmierung, Datenbanken und der Entwicklung digitaler Anwendungen erworben. Logisches Denken, Problemlösung und das Erlernen neuer Technologien machen mir Freude.',
-        'about.p3': 'Derzeit suche ich einen Ausbildungsplatz im IT-Bereich in Deutschland. Meine Ausbildung im Bereich Full-Stack Development bildet dafür eine gute Grundlage. Ich bin offen für verschiedene IT-Fachrichtungen und motiviert, neue Technologien und Arbeitsbereiche kennenzulernen. Durch praktische Erfahrungen möchte ich meine Kenntnisse erweitern und mich in einem professionellen Umfeld weiterentwickeln.',
+    // Footer
+    'footer.role': 'Full-Stack Development Graduate'
+  },
 
-        // Why Germany
-        'why.title': 'Warum Deutschland?',
-        'why.subtitle': 'Meine Motivation',
-        'why.p1': 'Deutschland bietet sehr gute Möglichkeiten für eine berufliche Ausbildung und Weiterentwicklung, insbesondere im Bereich der Informationstechnologie.',
-        'why.p2': 'Ich möchte an realen Projekten mitarbeiten, von erfahrenen Fachkräften lernen und verstehen, wie IT-Systeme, digitale Lösungen, Daten und Geschäftsprozesse in einem Unternehmen funktionieren. Genau diese Verbindung von Theorie und praktischer Erfahrung suche ich.',
-        'why.p3': 'Deutschland ist für Technologie, Innovation und hohe Qualitätsstandards bekannt. In diesem Umfeld möchte ich mein technisches Wissen erweitern und mich sowohl beruflich als auch persönlich weiterentwickeln.',
+  de: {
+    // Navigation
+    'nav.about': 'Über mich',
+    'nav.whyGermany': 'Warum Deutschland',
+    'nav.skills': 'Kenntnisse',
+    'nav.projects': 'Projekte',
+    'nav.education': 'Ausbildung',
+    'nav.experience': 'Erfahrung',
+    'nav.contact': 'Kontakt',
 
-        // Skills
-        'skills.title': 'Technische Kenntnisse',
-        'skills.subtitle': 'Technologien und Werkzeuge, mit denen ich gearbeitet habe',
+    // Hero
+    'hero.eyebrow': 'Absolventin im Bereich Full-Stack Development',
+    'hero.role': 'Angehende Softwareentwicklerin | Anwendungsentwicklung',
+    'hero.tagline': 'Ausgebildet im Bereich Full-Stack Web Development mit praktischer Erfahrung in der Entwicklung von Webanwendungen und modernen Entwicklungstechnologien. Interessiert an Anwendungsarchitektur, Backend-Entwicklung und datenbankgestützten Lösungen.',
+    'hero.seeking': 'Derzeit auf der Suche nach einer Ausbildung zur Fachinformatikerin für Anwendungsentwicklung (2027) in Deutschland.',
+    'hero.location': 'Fès, Marokko',
+    'hero.ctaWork': 'Projekte ansehen',
+    'hero.ctaContact': 'Kontakt aufnehmen',
+    'hero.ctaCV': 'Lebenslauf herunterladen',
 
-        // Projects
-        'projects.title': 'Meine Projekte',
-        'projects.subtitle': 'Einige meiner bisherigen Arbeiten',
-        'projects.view': 'Projekt ansehen',
-        'projects.code': 'Quellcode',
+    // About
+    'about.label': '01 Über mich',
+    'about.title': 'Über mich',
+    'about.p1': 'Ich bin Absolventin im Bereich Full-Stack Development aus Fès, Marokko, mit einem technischen Hintergrund in der Entwicklung von Webanwendungen und den Grundlagen der Softwareentwicklung.',
+    'about.p2': 'Meine Berufsausbildung im Bereich Digital Development mit Schwerpunkt Web Full Stack habe ich im September 2026 am ISTA Hay El Adarissa – OFPPT abgeschlossen.',
+    'about.p3': 'Mein technischer Hintergrund umfasst Frontend- und Backend-Entwicklung, Datenbankdesign, Programmierung und Anwendungsentwicklung. Während meines Praktikums bei MedinaClick habe ich im Team an einer Hotelverwaltungsanwendung mitgearbeitet. Zudem habe ich eigene Projekte wie Écloria und Fixora konzipiert und entwickelt.',
+    'about.p4': 'Besonders interessiere ich mich für die Entwicklung zuverlässiger, gut strukturierter Softwarelösungen und die kontinuierliche Erweiterung meiner technischen Kenntnisse.',
 
-        // Education
-        'education.title': 'Ausbildung',
-        'education.subtitle': 'Mein Bildungsweg',
+    // Why Germany
+    'why.label': '02 Warum Deutschland?',
+    'why.title': 'Warum Deutschland?',
+    'why.p1': 'Das duale Ausbildungssystem in Deutschland bietet eine ideale Kombination aus strukturierter technischer Ausbildung und praktischer Berufserfahrung.',
+    'why.p2': 'Ich schätze den praxisnahen Ansatz, die Möglichkeit, an realen Entwicklungsprojekten mitzuarbeiten, und die Chance, in einem erfahrenen technischen Team zu lernen.',
+    'why.p3': 'Durch eine Ausbildung in Deutschland möchte ich mein Wissen im Bereich Softwareentwicklung vertiefen, meine beruflichen Fähigkeiten stärken und eine langfristige Karriere in der Anwendungsentwicklung aufbauen.',
 
-        // Experience
-        'experience.title': 'Erfahrung',
-        'experience.subtitle': 'Praktische Erfahrungen',
+    // Career Objective
+    'goal.label': '03 Berufliches Ziel',
+    'goal.title': 'Berufliches Ziel',
+    'goal.headline': 'Ausbildung zur Fachinformatikerin für Anwendungsentwicklung – 2027',
+    'goal.body': 'Mein berufliches Ziel ist es, mich durch eine duale Ausbildung in Deutschland auf die Anwendungsentwicklung zu spezialisieren. Aufbauend auf meinem Hintergrund im Full-Stack Development möchte ich meine Fähigkeiten in Softwareengineering, Backend-Programmierung, Datenbankmanagement und der Konzeption effizienter Anwendungen weiterentwickeln.',
+    'goal.footer': 'Ich bringe eine solide technische Grundlage, praktische Projekterfahrung, eine hohe Lernbereitschaft und eine strukturierte Problemlösungsfähigkeit mit.',
 
-        // Career Goal
-        'goal.title': 'Mein berufliches Ziel',
-        'goal.headline': 'Ausbildung im IT-Bereich',
-        'goal.body': 'Mein Ziel ist es, eine Ausbildung im IT-Bereich in Deutschland zu beginnen. Durch meine Ausbildung im Bereich Full-Stack Development habe ich erste Kenntnisse in Programmierung, Datenbanken und digitalen Lösungen erworben. Ich bin offen für verschiedene IT-Fachrichtungen, darunter Anwendungsentwicklung, Systemintegration, Daten- und Prozessanalyse sowie Digitalisierungsmanagement. Ich möchte neue Bereiche kennenlernen und meine Fähigkeiten durch praktische Erfahrungen und eine fundierte Ausbildung weiterentwickeln.',
-        'goal.footer': 'Mein Ziel ist es, langfristig im IT-Bereich zu arbeiten. Ich bin bereit, Neues zu lernen, Verantwortung zu übernehmen und mich neuen Herausforderungen zu stellen.',
+    // Skills
+    'skills.label': '04 Kenntnisse',
+    'skills.title': 'Technische Kenntnisse',
+    'skills.frontend': 'Frontend-Entwicklung',
+    'skills.backend': 'Backend-Entwicklung',
+    'skills.databases': 'Datenbankmanagement',
+    'skills.concepts': 'Softwarekonzepte',
+    'skills.tools': 'Entwicklungswerkzeuge',
+    'skills.office': 'Office-Anwendungen',
 
-        // Contact
-        'contact.title': 'Kontakt',
-        'contact.subtitle': 'Nehmen Sie gerne Kontakt mit mir auf',
-        'contact.name': 'Ihr Name',
-        'contact.email': 'Ihre E-Mail-Adresse',
-        'contact.message': 'Ihre Nachricht',
-        'contact.send': 'Nachricht senden',
+    // Languages
+    'lang.label': '05 Sprachen',
+    'lang.title': 'Sprachen',
+    'lang.ar': 'Arabisch',
+    'lang.arLevel': 'Muttersprache',
+    'lang.de': 'Deutsch',
+    'lang.deLevel': 'B2 – telc-Zertifikat, 2026',
+    'lang.fr': 'Französisch',
+    'lang.frLevel': 'B2',
+    'lang.en': 'Englisch',
+    'lang.enLevel': 'B1',
 
-        // Footer
-        'footer.rights': 'Alle Rechte vorbehalten.',
-        'footer.made': 'Gestaltet und entwickelt von Lobna El Amrany'
-    }
+    // Projects
+    'projects.label': '06 Ausgewählte Projekte',
+    'projects.title': 'Ausgewählte Projekte',
+    'status.live': 'Abgeschlossen · Live-Anwendung',
+    'status.completed': 'Abgeschlossen',
+    'status.teamInternship': 'Teamprojekt · Praktikum',
+    'project.focus': 'Schwerpunkt',
+    'project.tech': 'Technologien',
+
+    'project.ecloria.subtitle': 'E-Commerce-Plattform für Kosmetik',
+    'project.ecloria.overview': 'Eine Full-Stack-E-Commerce-Anwendung für den Kosmetikmarkt mit Produktkatalogverwaltung, Kundenbestellungen, Lagerkontrolle, Lieferantenverwaltung und einem administrativen Dashboard.',
+    'project.ecloria.focus': 'Full-Stack-Entwicklung, Datenbankmanagement, Lagerprozesse und E-Commerce-Funktionalität.',
+
+    'project.fixora.subtitle': 'Plattform für Servicebuchungen',
+    'project.fixora.overview': 'Eine webbasierte Plattform für Servicebuchungen, die Servicemanagement mit Kundenbuchungsprozessen verbindet. Die Anwendung konzentriert sich auf die Organisation von Dienstleistungen und die Verwaltung von Buchungsvorgängen über eine strukturierte Oberfläche.',
+    'project.fixora.focus': 'Backend-Entwicklung, Anwendungslogik, Datenbankintegration und responsive Benutzeroberflächen.',
+
+    'project.hotelapp.subtitle': 'Hotelverwaltungssystem',
+    'project.hotelapp.overview': 'Eine Hotelverwaltungs-Webanwendung, die im Rahmen eines Abschlussprojekts während meines Praktikums bei MedinaClick entwickelt wurde. Im Team habe ich an Backend-Funktionen und datenbankbezogenen Features mitgearbeitet.',
+    'project.hotelapp.focus': 'Teamzusammenarbeit, Backend-Implementierung, Datenbankoperationen und Anwendungstests.',
+
+    // Education
+    'edu.label': '07 Ausbildung',
+    'edu.title': 'Ausbildung',
+    'edu.ofppt.title': 'Technicien Spécialisé – Développement Digital',
+    'edu.ofppt.place': 'ISTA Hay El Adarissa – OFPPT, Fès, Marokko',
+    'edu.ofppt.note': 'Schwerpunkt: Web Full Stack · Abschluss: September 2026',
+    'edu.bac.title': 'Baccalauréat – Sciences Physiques',
+    'edu.bac.place': 'Fès, Marokko',
+    'edu.germanCourses.title': 'Deutschkurse',
+    'edu.germanCourses.place': 'Institut Yamama Zarqa, Fès, Marokko',
+    'edu.german.title': 'telc Deutsch B2 – Sprachzertifikat',
+    'edu.german.place': 'Casablanca, Marokko',
+
+    // Experience
+    'exp.label': '08 Berufliche Erfahrung',
+    'exp.title': 'Berufliche Erfahrung',
+    'exp.period': '01. April 2026 – 01. Mai 2026',
+    'exp.role': 'Praktikum im Bereich Webentwicklung',
+    'exp.place': 'MedinaClick, Fès, Marokko',
+    'exp.b1': 'Mitarbeit an der Entwicklung von HotelApp, einer Hotelverwaltungs-Webanwendung, im Entwicklungsteam.',
+    'exp.b2': 'Implementierung von Backend-Funktionen mit PHP und Laravel.',
+    'exp.b3': 'Arbeit mit MySQL-Datenbanken und Anwendungsdaten.',
+    'exp.b4': 'Unterstützung bei Debugging, Tests und der Verbesserung von Anwendungsfunktionen.',
+
+    // Interests
+    'int.label': '09 Über die Technik hinaus',
+    'int.title': 'Über die Technik hinaus',
+    'int.body': 'Zeichnen, Lesen und Sport. Außerdem interessiere ich mich für visuelles Design, kreative Ideen und neue Technologien.',
+
+    // Contact
+    'contact.label': '10 Kontakt',
+    'contact.title': 'Kontakt',
+    'contact.intro': 'Ich interessiere mich für Möglichkeiten einer Berufsausbildung im Bereich Anwendungsentwicklung in Deutschland ab 2027.',
+    'contact.location': 'Fès, Marokko',
+    'contact.cv': 'Deutschen Lebenslauf herunterladen',
+
+    // Footer
+    'footer.role': 'Absolventin im Bereich Full-Stack Development'
+  }
 };
