@@ -22,14 +22,14 @@
 
 .btn-primary {
   background-color: var(--color-accent);
-  color: #FFFFFF;
+  color: #F7F9F6;
   border-color: var(--color-accent);
 }
 
 .btn-primary:hover {
   background-color: var(--color-accent-hover);
   border-color: var(--color-accent-hover);
-  color: #FFFFFF;
+  color: #F7F9F6;
 }
 
 .btn-secondary {
