@@ -4,35 +4,35 @@
 
 [data-theme="dark"] {
   /* ---------- COLORS — DARK MODE ---------- */
-  --color-bg:               #1F181C;
-  --color-surface:          #2A2127;
-  --color-surface-elevated: #332930;
-  --color-text-primary:     #F0EAE6;
-  --color-text-secondary:   #C4B8BD;
-  --color-text-muted:       #958A8F;
+  --color-bg:               #0E1A15;
+  --color-surface:          #14261E;
+  --color-surface-elevated: #1B3328;
+  --color-text-primary:     #E8F0EB;
+  --color-text-secondary:   #A8CBB7;
+  --color-text-muted:       #6B8A7A;
 
-  /* Primary accent — Light Burgundy */
-  --color-accent:           #C08A98;
-  --color-accent-hover:     #D4A5B0;
+  /* Primary accent — Mint green */
+  --color-accent:           #4DB88A;
+  --color-accent-hover:     #6BCBA0;
 
-  /* Secondary accent — Soft Blush */
-  --color-accent-soft:      #E0B8B4;
-  --color-accent-soft-hover:#EDCBC7;
+  /* Secondary accent — Teal */
+  --color-accent-soft:      #009688;
+  --color-accent-soft-hover:#00B3A1;
 
-  /* Tertiary — Light Gold */
-  --color-gold:             #D4B57A;
-  --color-gold-soft:        #3A3020;
+  /* Tertiary — Mint light */
+  --color-gold:             #A8CBB7;
+  --color-gold-soft:        #1B3328;
 
   /* Borders */
-  --color-border:           #3A3036;
-  --color-border-strong:    #4F4449;
-  --color-focus-ring:       #C08A98;
+  --color-border:           #1F3A2E;
+  --color-border-strong:    #2A4D3D;
+  --color-focus-ring:       #4DB88A;
 
   /* Status */
-  --color-success:          #C08A98;
-  --color-success-bg:       #3A2A30;
-  --color-progress:         #D4A5B5;
-  --color-progress-bg:      #3A2A30;
+  --color-success:          #4DB88A;
+  --color-success-bg:       #14261E;
+  --color-progress:         #6BCBA0;
+  --color-progress-bg:      #14261E;
 
   /* Shadows */
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
@@ -43,11 +43,11 @@
 /* ---------- DARK MODE SPECIFIC FIXES ---------- */
 
 [data-theme="dark"] .btn-primary {
-  color: #1F181C;
+  color: #0E1A15;
 }
 
 [data-theme="dark"] .btn-primary:hover {
-  color: #1F181C;
+  color: #0E1A15;
 }
 
 [data-theme="dark"] .portrait-frame::before {
