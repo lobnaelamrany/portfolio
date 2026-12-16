@@ -97,7 +97,7 @@ window.translations = {
     'lang.fr': 'French',
     'lang.frLevel': 'B2',
     'lang.en': 'English',
-    'lang.enLevel': 'B1',
+    'lang.enLevel': 'B2',
 
     // Career Objective
     'goal.label': '07 Career Objective',
@@ -155,79 +155,4 @@ window.translations = {
 
     // Projects
     'projects.label': '03 Projekte',
-    'projects.title': 'Ausgewählte Projekte',
-    'status.live': 'Abgeschlossen · Live-Anwendung',
-    'status.completed': 'Abgeschlossen',
-    'status.teamInternship': 'Teamprojekt · Praktikum',
-    'project.features': 'Hauptfunktionen',
-    'project.contribution': 'Mein Beitrag',
-    'project.tech': 'Technologien',
-
-    'project.ecloria.subtitle': 'E-Commerce-Plattform für Kosmetik',
-    'project.ecloria.overview': 'Eine Full-Stack-E-Commerce-Anwendung zur Verwaltung eines Online-Kosmetikshops.',
-    'project.ecloria.f1': 'Produkt- und Kategorienverwaltung',
-    'project.ecloria.f2': 'Kundenbestellungsverwaltung',
-    'project.ecloria.f3': 'Lager- und Bestandsverfolgung',
-    'project.ecloria.f4': 'Lieferantenverwaltung',
-    'project.ecloria.f5': 'Admin-Dashboard',
-
-    'project.fixora.subtitle': 'Plattform für Servicebuchungen',
-    'project.fixora.overview': 'Eine Webanwendung zur Organisation von Servicebuchungen und Verwaltung servicebezogener Informationen.',
-
-    'project.hotelapp.subtitle': 'Hotelverwaltungssystem',
-    'project.hotelapp.overview': 'Ein teambasiertes Hotelverwaltungsprojekt, das während meines Praktikums bei MedinaClick entwickelt wurde.',
-    'project.hotelapp.contribution': 'Mein Beitrag konzentrierte sich auf Backend-Entwicklung, Datenbankarbeit und das Testen von Anwendungsfunktionen.',
-
-    // Experience
-    'exp.label': '04 Erfahrung',
-    'exp.title': 'Praktische Erfahrung',
-    'exp.period': '01. April 2026 – 01. Mai 2026',
-    'exp.role': 'Praktikantin im Bereich Webentwicklung',
-    'exp.place': 'MedinaClick, Fès, Marokko',
-    'exp.b1': 'Mitarbeit an der Entwicklung einer Hotelverwaltungsanwendung.',
-    'exp.b2': 'Arbeit mit PHP und Laravel an Backend-Funktionen.',
-    'exp.b3': 'Nutzung von MySQL für datenbankbezogene Aufgaben.',
-    'exp.b4': 'Unterstützung bei Debugging und Tests.',
-    'exp.b5': 'Zusammenarbeit im Team während der Projektentwicklung.',
-
-    // Education
-    'edu.label': '05 Ausbildung',
-    'edu.title': 'Ausbildung & Zertifikate',
-    'edu.ofppt.title': 'Technicien Spécialisé – Développement Digital',
-    'edu.ofppt.option': 'Option Web Full Stack',
-    'edu.ofppt.place': 'Institut Spécialisé de Technologie Appliquée (ISTA) Hay El Adarissa – OFPPT, Fès, Marokko',
-    'edu.bac.title': 'Baccalauréat – Sciences Physiques',
-    'edu.bac.place': 'Fès, Marokko',
-    'edu.germanCourses.title': 'Deutschkurse',
-    'edu.germanCourses.place': 'Institut Yamama Zarqa – Fès, Marokko',
-    'edu.german.title': 'telc Deutsch B2 Zertifikat',
-    'edu.german.place': 'Casablanca, Marokko',
-
-    // Languages
-    'lang.label': '06 Sprachen',
-    'lang.title': 'Sprachen',
-    'lang.ar': 'Arabisch',
-    'lang.arLevel': 'Muttersprache',
-    'lang.de': 'Deutsch',
-    'lang.deLevel': 'B2',
-    'lang.fr': 'Französisch',
-    'lang.frLevel': 'B2',
-    'lang.en': 'Englisch',
-    'lang.enLevel': 'B1',
-
-    // Career Objective
-    'goal.label': '07 Berufsziel',
-    'goal.title': 'Mein Berufsziel',
-    'goal.body': 'Mein Ziel ist es, 2027 eine Ausbildung als Fachinformatikerin für Anwendungsentwicklung in Deutschland zu beginnen. Ich möchte mein Wissen in Programmierung, Softwareentwicklung und Datenbanktechnologien erweitern und dabei praktische Erfahrung in einem professionellen Umfeld sammeln.',
-    'goal.footer': 'Ich bin motiviert zu lernen, Verantwortung zu übernehmen und Schritt für Schritt als Softwareentwicklerin zu wachsen.',
-
-    // Contact
-    'contact.label': '08 Kontakt',
-    'contact.title': 'Kontakt aufnehmen',
-    'contact.intro': 'Ich freue mich auf neue Möglichkeiten in der Anwendungsentwicklung und einer Berufsausbildung in Deutschland.',
-    'contact.location': 'Fès, Marokko',
-
-    // Footer
-    'footer.role': 'Absolventin einer Berufsausbildung im Bereich Digital Development'
-  }
-};
+   
