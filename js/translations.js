@@ -67,7 +67,7 @@ window.translations = {
     'exp.title': 'Practical Experience',
     'exp.period': '01.04.2026 – 30.04.2026',
     'exp.role': 'Web Development Internship',
-    'exp.place': 'Medina Click – Fès, Morocco · medinaclick.com',
+    'exp.place': 'Medina Click – Fès, Morocco',
     'exp.b1': 'Contributed to the development of a hotel management application.',
     'exp.b2': 'Worked with PHP and Laravel on backend functionality.',
     'exp.b3': 'Used MySQL for database-related tasks.',
@@ -156,4 +156,4 @@ window.translations = {
     // Projects
     'projects.label': '03 Projekte',
     'projects.title': 'Ausgewählte Projekte',
-    'status.l
+    'status.live': 'Abgeschlossen ·
